@@ -44,4 +44,4 @@ This project analyzes customer churn behavior to identify the key factors that i
 The project provides actionable insights to understand customer churn behavior and helps businesses design better customer retention strategies.
 
 ## Author
-Surya Sahu
+Sujrya Sahu
